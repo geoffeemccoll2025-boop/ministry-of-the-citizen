@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vault — Letters and Replies — Ministry of the Citizen</title>
+<meta name="description" content="Ten letter-and-reply pairs from the Ministry of the Citizen's record, published in full with personal contact details withheld.">
+<style>
+      :root {
+        --navy: #0a1f3c;
+        --navy-deep: #061530;
+        --navy-soft: #14305c;
+        --silver: #c3cad4;
+        --silver-bright: #e8ecf1;
+        --paper: #f7f5ef;
+        --paper-card: #fffdf8;
+        --ink: #1c2330;
+        --ink-soft: #4a5468;
+        --line: #ddd8cb;
+        --accent: #8a6d2f;
+        --accent-soft: #efe8d6;
+        --fact-bg: #eceff3;
+        --on-navy: #eef1f6;
+        --on-navy-soft: #b9c4d6;
+        --shadow: 0 1px 2px rgba(10, 31, 60, 0.05), 0 8px 22px rgba(10, 31, 60, 0.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --navy: #0d2447;
+          --navy-deep: #050f22;
+          --navy-soft: #1a3866;
+          --paper: #0a1626;
+          --paper-card: #0f2142;
+          --ink: #e9edf3;
+          --ink-soft: #a9b6c9;
+          --line: #26395c;
+          --accent: #d3af5f;
+          --accent-soft: #1c2c4c;
+          --fact-bg: #13294d;
+          --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 22px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0; background: var(--paper); color: var(--ink);
+        font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .serif { font-family: "Newsreader", Georgia, "Times New Roman", serif; line-height: 1.22; margin: 0; }
+      p { margin: 0; }
+      a { color: var(--navy-soft); }
+      @media (prefers-color-scheme: dark) { a { color: var(--silver); } }
+      .read { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+      .wide { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+      /* Nav */
+      .topbar {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--paper) 94%, transparent);
+        backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+      }
+      .topbar-inner {
+        display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px;
+        max-width: 1080px; margin: 0 auto; padding: 8px 20px;
+      }
+      .topbar img { width: 38px; height: 38px; border-radius: 50%; display: block; }
+      .topbar .brand {
+        font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.05rem;
+        color: var(--ink); text-decoration: none; white-space: nowrap;
+      }
+      .topbar nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 2px; }
+      .topbar nav a {
+        display: inline-flex; align-items: center; min-height: 38px; padding: 6px 10px;
+        font-size: 0.88rem; font-weight: 600; color: var(--ink-soft);
+        text-decoration: none; border-radius: 6px;
+      }
+      .topbar nav a:hover, .topbar nav a:focus-visible { color: var(--ink); background: var(--accent-soft); }
+      @media (max-width: 640px) {
+        .topbar-inner { flex-direction: column; align-items: flex-start; gap: 4px; padding: 10px 16px; }
+        .topbar nav { margin-left: 0; }
+        .topbar nav a { padding: 6px 8px 6px 0; font-size: 0.84rem; min-height: 36px; }
+        .topbar .brand { font-size: 1rem; }
+      }
+
+      /* Hero */
+      .hero {
+        background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+        color: var(--on-navy); text-align: center; padding: 60px 20px 68px;
+      }
+      .hero .emblem {
+        width: 160px; height: 160px; border-radius: 50%; display: block; margin: 0 auto 26px;
+        box-shadow: 0 10px 34px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(195, 202, 212, 0.35);
+      }
+      .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 600; }
+      .hero .rule { width: 64px; height: 2px; background: var(--silver); margin: 24px auto; opacity: 0.75; }
+      .hero .lede {
+        max-width: 620px; margin: 0 auto; font-family: "Newsreader", Georgia, serif;
+        font-size: clamp(1.12rem, 2.6vw, 1.35rem); line-height: 1.55;
+      }
+      .hero .sub { max-width: 600px; margin: 18px auto 0; color: var(--on-navy-soft); font-size: 1rem; }
+      .hero .motto {
+        margin-top: 28px; font-size: 0.8rem; font-weight: 700;
+        letter-spacing: 0.22em; text-transform: uppercase; color: var(--silver);
+      }
+
+      /* Plain language lede */
+      .plain-lede { padding: 56px 0 8px; }
+      .plain-lede h2 { font-size: clamp(1.9rem, 4.5vw, 2.4rem); font-weight: 600; margin-bottom: 20px; }
+      .plain-lede .lede-body { font-family: "Newsreader", Georgia, serif; font-size: clamp(1.18rem, 2.8vw, 1.38rem); line-height: 1.6; }
+      .plain-lede .lede-body p + p { margin-top: 20px; }
+      .plain-lede .lede-close { font-weight: 600; }
+
+      /* Sections */
+      section { padding: 72px 0; }
+      section.alt { background: var(--paper-card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      section.navy-band { background: var(--navy-deep); color: var(--on-navy); }
+      .kicker {
+        font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em;
+        text-transform: uppercase; color: var(--accent); margin-bottom: 14px;
+      }
+      section.navy-band .kicker { color: var(--silver); }
+      h2 { font-size: clamp(1.7rem, 4vw, 2.25rem); font-weight: 600; margin-bottom: 18px; }
+      h3.subhead { font-size: 1.4rem; font-weight: 600; margin: 44px 0 12px; }
+      .prose p + p { margin-top: 16px; }
+      .prose p { color: var(--ink); }
+      .soft { color: var(--ink-soft); }
+      section.navy-band .soft { color: var(--on-navy-soft); }
+
+      /* Sermon */
+      .sermon-body { font-family: "Newsreader", Georgia, serif; font-size: 1.15rem; line-height: 1.75; margin-top: 26px; }
+      .sermon-body p + p { margin-top: 1.3em; }
+      .sermon-body p:first-of-type::first-letter {
+        font-size: 3.1em; float: left; line-height: 0.85; padding: 4px 10px 0 0;
+        font-weight: 600; color: var(--navy-soft);
+      }
+      @media (prefers-color-scheme: dark) { .sermon-body p:first-of-type::first-letter { color: var(--silver); } }
+      .sermon-label { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 0.92rem; }
+
+      /* Method */
+      .method { list-style: none; margin: 26px 0 0; padding: 0; counter-reset: step; }
+      .method li { counter-increment: step; position: relative; padding: 14px 0 14px 52px; border-bottom: 1px solid var(--line); }
+      .method li:last-child { border-bottom: none; }
+      .method li::before {
+        content: counter(step); position: absolute; left: 0; top: 12px;
+        width: 34px; height: 34px; border-radius: 50%;
+        border: 1.5px solid var(--accent); color: var(--accent);
+        font-family: "Newsreader", Georgia, serif; font-weight: 700;
+        display: flex; align-items: center; justify-content: center; font-size: 1rem;
+      }
+      .method strong { display: block; }
+      .method span { color: var(--ink-soft); font-size: 0.95rem; }
+      .work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 44px; margin-top: 40px; }
+      @media (max-width: 700px) { .work-grid { grid-template-columns: 1fr; } }
+      .work-grid h3 { font-size: 1.22rem; font-weight: 600; margin-bottom: 8px; }
+      .work-grid p { color: var(--ink-soft); font-size: 0.97rem; }
+
+      /* Brakes */
+      .brakes { list-style: none; margin: 28px 0 0; padding: 0; }
+      .brakes li { display: flex; gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+      .brakes li:last-child { border-bottom: none; }
+      .brakes .num { font-family: "Newsreader", Georgia, serif; font-size: 1.7rem; font-weight: 600; color: var(--accent); line-height: 1.1; min-width: 34px; }
+      .brakes strong { display: block; margin-bottom: 2px; }
+      .brakes p { color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* Issue files */
+      .file-entry {
+        background: var(--paper-card); border: 1px solid var(--line); border-radius: 10px;
+        box-shadow: var(--shadow); padding: 28px 26px; margin-top: 22px;
+      }
+      .file-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+      .file-head h3 { font-size: 1.35rem; font-weight: 600; }
+      .badge {
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+        border: 1.5px solid var(--navy-soft); color: var(--navy-soft);
+        padding: 4px 10px; border-radius: 999px; white-space: nowrap;
+      }
+      @media (prefers-color-scheme: dark) { .badge { border-color: var(--silver); color: var(--silver); } }
+      .badge.commit { border-color: var(--accent); color: var(--accent); }
+      .file-meta { margin-top: 8px; font-size: 0.86rem; color: var(--ink-soft); }
+      .file-entry .problem { margin-top: 14px; }
+      .facts {
+        background: var(--fact-bg); border-radius: 8px; padding: 18px 20px; margin-top: 18px;
+      }
+      .facts .facts-title { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 10px; }
+      .facts ul { margin: 0; padding-left: 20px; }
+      .facts li { font-size: 0.94rem; margin-top: 6px; }
+      .facts li:first-child { margin-top: 0; }
+      .facts .src { font-style: italic; color: var(--ink-soft); }
+      .file-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 36px; margin-top: 18px; }
+      @media (max-width: 700px) { .file-cols { grid-template-columns: 1fr; } }
+      .file-cols h4, .timeline h4 {
+        font-family: "Public Sans", sans-serif; font-size: 0.8rem; font-weight: 700;
+        letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px;
+      }
+      .file-cols p { font-size: 0.95rem; color: var(--ink); }
+      .file-cols ul { margin: 0; padding-left: 20px; }
+      .file-cols li { font-size: 0.95rem; margin-top: 4px; }
+      .timeline { margin-top: 20px; border-top: 1px solid var(--line); padding-top: 16px; }
+      .timeline ul { list-style: none; margin: 0; padding: 0; }
+      .timeline li { font-size: 0.93rem; color: var(--ink-soft); margin-top: 5px; }
+      .timeline li strong { color: var(--ink); font-weight: 600; }
+
+      /* Ledger */
+      .stamp {
+        display: inline-block; border: 1.5px solid var(--silver); color: var(--silver-bright);
+        border-radius: 6px; padding: 6px 14px; font-weight: 700; font-size: 0.85rem;
+        letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 22px;
+      }
+      .ledger { margin-top: 30px; border-top: 1px solid var(--navy-soft); }
+      .ledger-row {
+        display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px;
+        padding: 18px 0; border-bottom: 1px solid var(--navy-soft);
+      }
+      .ledger-row .n {
+        font-family: "Newsreader", Georgia, serif; font-size: 2.3rem; font-weight: 600;
+        color: var(--silver-bright); min-width: 74px; line-height: 1;
+      }
+      .ledger-row .what { flex: 1 1 260px; }
+      .ledger-row .what strong { display: block; font-size: 1.02rem; }
+      .ledger-row .what span { color: var(--on-navy-soft); font-size: 0.9rem; }
+      .ledger-group {
+        margin-top: 30px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em;
+        text-transform: uppercase; color: var(--silver);
+      }
+      .rules { margin-top: 30px; max-width: 680px; color: var(--on-navy-soft); font-size: 0.94rem; }
+      .rules p + p { margin-top: 10px; }
+      .commitment { margin-top: 30px; border: 1px solid var(--navy-soft); border-radius: 10px; padding: 24px 24px; background: rgba(195, 202, 212, 0.06); max-width: 760px; }
+      .commitment .serif { font-size: 1.22rem; font-style: italic; line-height: 1.5; }
+      .commitment .who { margin-top: 10px; font-size: 0.9rem; color: var(--on-navy-soft); }
+      .outcome-label { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--silver); margin-bottom: 10px; }
+
+      /* Simple lists (Missing Numbers, Clocks) */
+      .plain-list { list-style: none; margin: 26px 0 0; padding: 0; }
+      .plain-list li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+      .plain-list li:last-child { border-bottom: none; }
+      .plain-list .when { font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 1.08rem; display: block; margin-bottom: 4px; }
+      .plain-list p { color: var(--ink-soft); font-size: 0.97rem; }
+
+      /* Input section */
+      .questions { margin: 24px 0 0; padding-left: 22px; }
+      .questions li { margin-top: 10px; }
+      .expectations {
+        background: var(--accent-soft); border-radius: 8px; padding: 18px 20px; margin-top: 26px;
+        font-size: 0.97rem;
+      }
+      .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0 4px; }
+      .chip {
+        font: inherit; font-size: 0.92rem; font-weight: 600; min-height: 40px; padding: 8px 16px;
+        border-radius: 999px; border: 1.5px solid var(--navy-soft); background: transparent;
+        color: var(--ink); cursor: pointer;
+      }
+      .chip:hover { background: var(--accent-soft); }
+      .chip[aria-pressed="true"] { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+      @media (prefers-color-scheme: dark) {
+        .chip { border-color: var(--silver); }
+        .chip[aria-pressed="true"] { background: var(--silver); color: var(--navy-deep); border-color: var(--silver); }
+      }
+      .chip-msg { min-height: 1.6em; color: var(--ink-soft); font-size: 0.95rem; margin-top: 10px; }
+      .social-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+      .social-btn {
+        display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 10px 18px;
+        border-radius: 8px; background: var(--navy); color: var(--on-navy);
+        font-weight: 600; font-size: 0.95rem; text-decoration: none;
+      }
+      .social-btn:hover, .social-btn:focus-visible { background: var(--navy-soft); }
+      .social-btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+      .social-plain {
+        display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 10px 18px;
+        border-radius: 8px; border: 1.5px solid var(--line); color: var(--ink);
+        font-weight: 600; font-size: 0.95rem;
+      }
+      .social-plain svg { width: 18px; height: 18px; fill: var(--navy-soft); flex: none; }
+      @media (prefers-color-scheme: dark) { .social-plain svg { fill: var(--silver); } }
+      .help-box { margin-top: 34px; border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; background: var(--paper-card); }
+      .help-box h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 8px; }
+      .help-box p, .help-box li { font-size: 0.96rem; color: var(--ink-soft); }
+      .help-box ul { margin: 10px 0 0; padding-left: 20px; }
+      .help-box li { margin-top: 6px; }
+      .help-box strong { color: var(--ink); }
+
+      /* Section subtitles */
+      .section-sub { font-size: 1.02rem; line-height: 1.55; color: var(--ink-soft); margin: -6px 0 22px; max-width: 640px; }
+      section.navy-band .section-sub { color: var(--on-navy-soft); }
+
+      /* Independence box */
+      .independence-box {
+        border: 1.5px solid var(--accent); background: var(--accent-soft);
+        border-radius: 10px; padding: 22px 24px; margin: 28px 0 8px;
+      }
+      .independence-box h3 { font-size: 1.18rem; font-weight: 600; margin-bottom: 10px; }
+      .independence-box ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+      .independence-box li { font-weight: 600; font-size: 0.96rem; }
+      .independence-box p { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); }
+
+      /* Anatomy strip + Where We Look */
+      .strip-title { font-size: 1.28rem; font-weight: 600; margin: 46px 0 8px; }
+      .strip-sub { color: var(--ink-soft); font-size: 0.97rem; margin-bottom: 18px; }
+      .anatomy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 640px) { .anatomy-grid { grid-template-columns: 1fr; } }
+      .anatomy-box { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+      .anatomy-box .an { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+      .anatomy-box strong { display: block; font-size: 1rem; margin-bottom: 4px; }
+      .anatomy-box p { font-size: 0.93rem; color: var(--ink-soft); }
+      .where-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+      @media (max-width: 640px) { .where-grid { grid-template-columns: 1fr; } }
+      .where-box { border-top: 3px solid var(--navy-soft); padding: 14px 4px 0; }
+      @media (prefers-color-scheme: dark) { .where-box { border-top-color: var(--silver); } }
+      .where-box strong { display: block; font-family: "Newsreader", Georgia, serif; font-size: 1.15rem; margin-bottom: 4px; }
+      .where-box p { font-size: 0.93rem; color: var(--ink-soft); }
+
+      /* Household line in issue files */
+      .household { margin-top: 12px; font-size: 0.97rem; border-left: 3px solid var(--accent); padding-left: 14px; }
+      .household strong { color: var(--accent); }
+
+      /* How We Count key */
+      .count-key { margin-top: 34px; border: 1px solid var(--navy-soft); border-radius: 10px; padding: 24px; background: rgba(195,202,212,0.06); max-width: 760px; }
+      .count-key h3 { font-size: 1.22rem; font-weight: 600; color: var(--on-navy); margin-bottom: 14px; }
+      .count-key dl { margin: 0; }
+      .count-key dt { font-weight: 700; font-size: 0.97rem; color: var(--silver-bright); margin-top: 14px; }
+      .count-key dt:first-child { margin-top: 0; }
+      .count-key dd { margin: 4px 0 0; font-size: 0.94rem; color: var(--on-navy-soft); }
+
+      /* Template */
+      .template-details { margin-top: 46px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); overflow: hidden; }
+      .template-details summary {
+        cursor: pointer; padding: 20px 22px; font-family: "Newsreader", Georgia, serif;
+        font-size: 1.25rem; font-weight: 600; list-style-position: outside; margin-left: 22px;
+      }
+      .template-details summary:hover { color: var(--navy-soft); }
+      @media (prefers-color-scheme: dark) { .template-details summary:hover { color: var(--silver); } }
+      .template-inner { padding: 0 22px 24px; }
+      .template-inner > p { color: var(--ink-soft); font-size: 0.96rem; margin-bottom: 16px; }
+      .template-text { white-space: pre-wrap; font-size: 0.92rem; line-height: 1.65; background: var(--paper-card); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; max-height: 420px; overflow: auto; }
+      .copy-btn {
+        margin-top: 18px; font: inherit; font-weight: 700; font-size: 0.92rem; min-height: 44px;
+        padding: 10px 20px; border-radius: 8px; cursor: pointer; border: none;
+        background: var(--accent); color: #fff;
+      }
+      @media (prefers-color-scheme: dark) { .copy-btn { color: #131313; } }
+      .copy-btn:hover { filter: brightness(1.08); }
+      .copy-status { margin-left: 12px; font-size: 0.9rem; color: var(--ink-soft); }
+
+      /* Footer */
+      footer { background: var(--navy-deep); color: var(--on-navy-soft); padding: 52px 20px 60px; text-align: center; }
+      footer img { width: 72px; height: 72px; border-radius: 50%; margin-bottom: 18px; }
+      footer .fname { font-family: "Newsreader", Georgia, serif; font-size: 1.3rem; color: var(--on-navy); font-weight: 600; }
+      footer p { max-width: 560px; margin: 12px auto 0; font-size: 0.92rem; }
+      footer .fmotto { margin-top: 22px; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--silver); }
+    </style>
+
+</head>
+<body>
+<main>
+<section class="pair">
+<p class="kicker">The Vault</p>
+<h1>Letters and replies, on the record</h1>
+<p class="section-sub">Ten exchanges from the Ministry's record, published in full on December 15, 2026: the letter as sent, and the reply as received. The Minister's street address and telephone number are withheld; everything else stands as written, including the parts where the answer was no. Where a reply arrived as a signed document, its text was verified against the signed original before publication. The Ministry's former web address, which appears in the signature of some letters as sent, is retired and is shown as such.</p>
+<p><a href="index.html">Back to the Public Record</a></p>
+</section>
+<section class="pair"><h2>PAIR 1 — Alberta disability benefits (CDB clawback / indexation)</h2>
+<ul>
+<li><strong>Letter date:</strong> October 13, 2026 (sent 10:17 AM MDT)</li>
+<li><strong>Desk:</strong> The Honourable Nathan Neudorf, Minister of Assisted Living and Social Services (ALSS.Minister@gov.ab.ca); cc Premier, MLA David Shepherd, Opposition Leader</li>
+<li><strong>Subject:</strong> Exempt the Canada Disability Benefit from AISH and ADAP — and make benefit indexation permanent</li>
+<li><strong>Reply:</strong> ALSS EFS Program Delivery, October 26, 2026 (reply-harvest register REP-006)</li>
+</ul>
+<h3>Letter as sent (full text, from the Sent capture)</h3>
+<p>Dear Minister Neudorf,</p>
+<p>I am an Edmonton resident who supports himself on the Assured Income for the Severely Handicapped (AISH). I am writing about Alberta's treatment of the federal Canada Disability Benefit (CDB), and about the indexation of AISH and ADAP. I am sharing the same facts with the Official Opposition, because this should not be a partisan question.</p>
+<p>Alberta counts the CDB as income under AISH and ADAP and deducts it dollar-for-dollar. A recipient who qualifies for the full federal benefit gains nothing: the monthly total stays exactly where it was, with $204.20 of it now arriving from Ottawa instead of from Alberta.</p>
+<p>The deduction has also been applied to money not yet received. Alberta required AISH and ADAP clients to apply for the CDB, and clients who had no federal decision by February 28, 2026 had $200 deducted from their April 2026 benefits — whether or not any federal payment had actually arrived.</p>
+<p>Alberta is nearly alone in this. Nine of Canada's thirteen provinces and territories exempt the CDB entirely, so the benefit Parliament created actually reaches the people it was meant for.</p>
+<p>The adequacy gap is not abstract. AISH's maximum living allowance is $1,940 a month. That leaves a single Edmontonian roughly $525 a month — about $6,300 a year — below the Market Basket Measure poverty line. The full CDB would close about 38% of that gap. Alberta's clawback closes none of it.</p>
+<p>The same clawback now applies under ADAP, which pays a maximum of $1,740 a month, with a $200 transition top-up that expires on December 31, 2027 — after which transitioned clients drop the full $200 at once.</p>
+<p>I ask three things. First, exempt the Canada Disability Benefit from AISH and ADAP income calculations. The cost of doing so has been independently derived at roughly $49–96 million a year — about 2.5 to 5 percent of the combined AISH/ADAP budget.</p>
+<p>Second, end the deduction of CDB amounts that have not yet been received; no one should lose provincial income over federal money that exists only on paper.</p>
+<p>Third, make inflation indexation of AISH and ADAP statutory, permanent, and tied to the full consumer price index. Alberta removed indexation in 2019 and restored it only in 2023, and recipients lost real ground in the de-indexed years that has never been recovered. The escalator that once governed these benefits was capped at the lesser of 2 percent and inflation — AISH rose about 2 percent in January 2026, while Alberta's consumer price index reached 3.8 percent by August — and Bill 12 removed even that legislated requirement, leaving future increases to regulation. A benefit that falls behind prices a little more each year is a cut delivered in instalments.</p>
+<p>Albertans with disabilities did not choose these numbers; governments did. I ask yours to choose differently.</p>
+<p>Respectfully,</p>
+<p>Geoffrey Hunter Edmonton, Alberta geoffeemccoll2025@gmail.com</p>
+<h3>Reply (full text)</h3>
+<p>Dear Geoffrey Hunter:</p>
+<p>Thank you for your follow up to the September 15, 2026, email sent to you regarding the Alberta Disability Assistance Program (ADAP), indexing of benefits and the federal Canada Disability Benefit (CDB).</p>
+<p>The former AISH program approach fully exempted the first $1,072 of monthly employment income, with earnings above that amount subject to a 50 per cent deduction within the applicable range. Under ADAP, the first $700 earned each month is fully exempt, and earnings above that amount are subject to a progressive deduction rate that begins at approximately two per cent and gradually increases to 57 per cent at higher income levels. Because the two programs calculate employment income differently, comparing only the fully exempt amounts does not show how benefits change across the full range of earnings. The effect on each client will depend on their employment income and household circumstances.</p>
+<p>Regarding the indexation of social benefits, in January 2026, benefit rates for AISH, Income Support,</p>
+<p>Alberta Seniors Benefit, Special Needs Assistance and the monthly disposable income amount to determine the Supplementary Accommodation Benefit increased by two per cent. Annual increases over the past four years have ensured that supports for vulnerable Albertans keep pace with inflation.</p>
+<p>In 2025, a standard escalator factor was introduced, which allowed the Government of Alberta (GoA) to improve consistency and provide greater flexibility to increase rates. It also allowed for better alignment across the GoA on how increases are applied and managed across government programs.</p>
+<p>With respect to the CDB, the 2024 federal budget stated that the intention of the CDB is “to see the combined amount of federal and provincial or territorial income supports for persons with disabilities grow to the level of Old Age Security and the Guaranteed Income Supplement,” which works out to be $1,925 per month as of January 2026. Alberta exceeds this benchmark.</p>
+<p>For more information or support specific to your circumstances, please visit <a href="https://www.alberta.ca/alberta-disability-assistance-program">www.alberta.ca/ADAP</a> or contact a worker by visiting <a href="https://www.alberta.ca/contact-aish-and-adap">www.alberta.ca/contact\-aish\-and\-adap</a> and clicking on the “local AISH and ADAP office" link.</p>
+<p>Thank you again for writing.</p>
+<p>![](cid:image001.png@01DD6537.AA58DCE0)</p>
+<p>Classification: Protected A</p>
+<hr>
+</section><section class="pair"><h2>PAIR 2 — No discharge into homelessness</h2>
+<ul>
+<li><strong>Letter date:</strong> October 13, 2026 (sent 2:43 PM)</li>
+<li><strong>Desk:</strong> The Honourable Rick Wilson, Minister of Mental Health and Addiction (MHA.Minister@gov.ab.ca); cc Premier, MLA Shepherd, Opposition Leader, MLA Eremenko</li>
+<li><strong>Subject:</strong> No discharge into homelessness — a protocol for Alberta's health, corrections, and treatment systems</li>
+<li><strong>Reply:</strong> Jenn Anderson, Acting Deputy Minister, Mental Health and Addiction, November 13, 2026 (register REP-010; signed letter AR 12225, delivered as a PDF attachment)</li>
+</ul>
+<h3>Letter as sent (full text, as quoted in the ministry's reply capture)</h3>
+<p>From: Geoffrey Hunter &lt;geoffeemccoll2025@gmail.com&gt; Sent: October 13, 2026 2:43 PM To: Minister of Mental Health and Addiction &lt;MHA.Minister@gov.ab.ca&gt; Cc: Office of the Premier &lt;Premier@gov.ab.ca&gt;; Edmonton.CityCentre@assembly.ab.ca; leader@albertandp.ca; Calgary.Currie@assembly.ab.ca Subject: No discharge into homelessness — a protocol for Alberta's health, corrections, and treatment systems</p>
+<p>CAUTION: This email has been sent from an external source. Treat hyperlinks and attachments in this email with care.</p>
+<p>Dear Minister Wilson,</p>
+<p>I am an Edmonton resident in recovery, writing about the day every treatment stay ends: discharge day. I have been through detox and treatment in this province, and I know what it is to walk out of a program and have to work out, that same day, where you will sleep. Everything a person builds in treatment is tested in the first days after they leave — and too often, that is exactly where the system lets go.</p>
+<p>Your government has made real investments in recovery, and they deserve to be named. Alberta has added more than 10,000 publicly funded treatment spaces. Four recovery communities are open, with seven more in development. In Edmonton, the province's Navigation and Support Centre has connected more than 3,000 people to services and over 230 people to housing, and your September announcement of pre-treatment housing in Edmonton — a bridge between detox and treatment — shows this government understands that recovery fails in the gaps between services, not inside them. Drug-poisoning deaths are down from their 2023 peak, though Alberta still lost more than a thousand people last year.</p>
+<p>But one gap remains wide open, and it is measured. In Edmonton's October 2024 Point-in-Time count, 3,902 people were experiencing homelessness — the highest number ever recorded here. Of them, 595 people, fifteen percent, spent count night inside public systems: hospitals, corrections, and treatment or detox facilities. Another 880 people were sleeping unsheltered. Edmonton's own homelessness analysis flags the mechanism behind those numbers — people released from hospitals and correctional facilities with nowhere to go. Every day, provincial systems hand people back to the street at the precise moment their recovery is most fragile.</p>
+<p>I ask for three things. First, adopt and publish a provincial no-discharge-into-homelessness protocol, binding on health, corrections, and treatment and detox facilities alike: no one leaves a provincial system without a named destination — housing, a shelter bed confirmed to have capacity, or a support centre — recorded before they walk out. Not a sidewalk. Second, publish discharge-outcome reporting every year, so the fifteen percent from the Point-in-Time count is tracked openly and driven down year over year. Third, protect recovery capacity through every transition: when a treatment program closes or moves, as the Henwood program did this year, publish the accounting — beds closed, beds opened, and what happened to everyone on the waitlist — so Edmonton's net treatment capacity never quietly shrinks.</p>
+<p>I am sharing this letter with the Premier, my MLA, and the Opposition, because recovery should not be a partisan file. Alberta has built much of the recovery system. I am asking you to close the one gap that undoes it — the door at the end.</p>
+<p>Respectfully,</p>
+<p>Geoffrey Hunter Edmonton, Alberta geoffeemccoll2025@gmail.com</p>
+<h3>Reply — covering email (full text)</h3>
+<p>Hello,</p>
+<p>Please find attached a response to your correspondence from the Acting Deputy Minister of Mental Health and Addiction.</p>
+<p>Kind regards,</p>
+<p>Mental Health and Addiction</p>
+<p>Classification: Protected A</p>
+<h3>Reply — the signed letter (full text, pdftotext extraction of the attached PDF "Response for Geoffrey Hunter.pdf")</h3>
+<p>geoffeemccoll2025@gmail.com Discharge Policies AR 12225</p>
+<p>Dear Geoffrey Hunter:</p>
+<p>Thank you for your email to the Honourable Rick Wilson, Minister of Mental Health and Addiction, regarding discharge policies. As Acting Deputy Minister of Mental Health and Addiction, I appreciate the opportunity to respond on behalf of the Government of Alberta.</p>
+<p>I would like to start by acknowledging the steps you have taken on your recovery journey and assure you the government is working with partners across the province, from law enforcement to social agencies to health care providers, to look for better ways to deliver mental health, addiction, and homelessness services.</p>
+<p>Acute Care Alberta is committed to safe and appropriate discharge planning for all patients, including those experiencing homelessness or housing instability. Discharge planning begins early and involves collaboration between healthcare providers, patients, families’/support persons, and community partners to identify ongoing healthcare and social support needs. Care teams work to connect patients with appropriate community resources, including social work supports, shelters, housing resources, addiction and mental health services, home care, and follow-up healthcare providers where appropriate. The goal is to support a safe transition from hospital to community and ensure patients receive information, referrals, and services tailored to their circumstances.</p>
+<p>In addition, to further enhance alignment between supports and services for Albertans experiencing homelessness and the Alberta Recovery Model, Mental Health and Addiction assumed responsibility for housing and homelessness supports previously administered by Assisted Living and Social Services. More information is available online about how Alberta’s government is transforming the mental health and addiction system through the Alberta Recovery Model.</p>
+<p>You mentioned the Edmonton and Calgary Navigation Centres in your email. The centres provide a coordinated point of access to services that can help vulnerable Albertans transition to appropriate community supports, including recovery coaching, shelter and housing, transportation, Indigenous services, identification services, and employment and financial supports.</p>
+<p>The Hope Health program, operated by Hope Mission, provides 110 medical support beds and 24/7 nursing care for individuals experiencing homelessness who are discharged from hospital. Daily interprofessional rounds, involving physicians, nurse practitioners, pharmacists, registered nurses, licensed practical nurses, and case management staff, support integrated care planning. Hope Mission transportation also operates 24/7 to transport clients from hospitals to Hope Health medical beds and other community-based destinations.</p>
+<p>The Integrated Stabilization Centre (ISC) opened in downtown Edmonton on August 28, 2026, providing a safe environment for publicly intoxicated adults following police or peace officer</p>
+<p>Classification: Protected A intervention. A joint project of Recovery Alberta and the Edmonton Police Service, the ISC offers medical stabilization, addiction and mental health assessments, brief interventions, and peer support from recovery coaches. It also provides supported referrals to appropriate services, including Lakeview Recovery Community, Recovery Alberta’s concurrent disorder unit at the Royal Alexandra Hospital, medical withdrawal management at Recovery Alberta’s Addiction Recovery Centre, the Edmonton Navigation and Support Centre, shelters, and other addiction or mental health treatment programs.</p>
+<p>We have heard concerns about the temporary closure of Henwood Treatment Centre in Edmonton in June after the site sustained significant damage from overland flooding. Recovery Alberta transitioned patients to alternative settings, including other addiction treatment facilities, and is continuing to work with patients to connect them with the treatment services and supports they need.</p>
+<p>This site has an important role in providing addiction treatment in Edmonton, including for patients with more complex needs requiring high-acuity care. Restoring services at the site is an important part of meeting current and future community needs. Recovery Alberta will resume voluntary addiction treatment services at the Henwood Treatment Centre once the required remediation, renovations, and improvements are complete. Preliminary estimates indicate the required remediation, renovations, and improvements could take an estimated one to two years to complete due to significant water damage and hazardous materials abatement.</p>
+<p>We also recognize the need to increase access to residential addiction treatment for people in the Edmonton corridor, and every effort will be made to address the unexpected reduction in available treatment beds. This includes: • Lakeview Recovery Community recently added 25 new beds, which are now open and accepting clients. • 75 more beds will be available later this year when the Enoch Recovery Community opens before the end of the year. • Construction of the Métis Nation of Alberta Recovery Community is expected to be completed in 2027. Once open, it will add another 75 new long-term treatment beds to the system.</p>
+<p>These new beds are part of a $30 million investment to add more than 400 new treatment, housing, and stabilization beds in the Edmonton area. We are strengthening Edmonton’s entire system of care so more people can get the help they need. Expanded capacity across the province is ensuring beds are available for those seeking treatment.</p>
+<p>You also mentioned recovery communities in your email. Six of the 11 recovery communities planned for Alberta have now opened their doors since 2023. The Red Deer and Lethbridge Recovery Communities opened in 2023, the Lakeview Recovery Community in Gunn opened in 2024, Calgary opened in 2025, and Blood Tribe and Siksika opened in 2026. The government is advancing plans for recovery communities in Edmonton and Grande Prairie. Three more recovery communities are being built in partnership with Enoch Cree Nation and the Métis Nation of Alberta, as previously noted, as well as Tsuut’ina Nation. Indigenous recovery communities will add over 375 new treatment beds.</p>
+<p>2/3</p>
+<p>Classification: Protected A In addition to recovery communities, provincial bed-based addiction treatment services provide a continuum of addiction treatment and recovery services, including medical withdrawal management, intensive treatment, and supportive recovery. Through recovery planning, care coordination, and connections to ongoing community-based supports, these services are intended to help individuals maintain continuity of care as they move through different stages of their recovery journey.</p>
+<p>Albertans can also now access the Addiction Bed Exploration Dashboard, developed to increase visibility and support navigation of publicly funded addiction beds across the province. The centralized dashboard displays detox, treatment, and recovery beds beds across Recovery Alberta operated and contracted sites, including recovery communities. Previously, those looking for a bed would have to manually search for facilities and reach out one by one to determine if a bed may be available.</p>
+<p>Lastly, Albertans can get information about mental health and addiction supports through 211 Alberta by calling 2-1-1, texting INFO to 211, or visiting ab.211.ca. 211 Alberta provides information, referrals, crisis support, and support for mental health and addiction services, as well as a wide range of community and social resources including housing, food and basic needs, employment, and financial supports. 211 Alberta is a free, confidential, 24/7 service. It is available in over 240 languages.</p>
+<p>Thank you again for writing. I wish you continued success on your recovery journey.</p>
+<p>Sincerely,</p>
+<p>Jenn Anderson Acting Deputy Minister Mental Health and Addiction</p>
+<p>cc:     Honourable Rick Wilson, Minister of Mental Health and Addiction</p>
+<p>Classification: Protected A</p>
+<hr>
+</section><section class="pair"><h2>PAIR 3 — Alberta refining</h2>
+<ul>
+<li><strong>Letter date:</strong> October 13, 2026 (sent 10:25 AM)</li>
+<li><strong>Desk:</strong> Premier of Alberta and the Honourable Brian Jean, Minister of Energy and Minerals (minister.energy@gov.ab.ca); cc MLA Shepherd, MLA Al-Guneid, MLA Ellingson</li>
+<li><strong>Subject:</strong> Exercising Provincial Jurisdiction to Secure Alberta Refining, Agricultural Competitiveness, and Domestic Affordability</li>
+<li><strong>Reply:</strong> Minister Brian Jean, October 28, 2026 (register REP-007; signed letter AR50973, delivered as a PDF attachment)</li>
+</ul>
+<h3>Letter as sent (full text, as quoted in the Minister's reply capture)</h3>
+<p>From: Geoffrey Hunter &lt;geoffeemccoll2025@gmail.com&gt;</p>
+<p>Sent: October 13, 2026 10:25 AM</p>
+<p>To: Office of the Premier &lt;Premier@gov.ab.ca&gt;; Minister of Energy and Minerals &lt;Minister.Energy@gov.ab.ca&gt;</p>
+<p>Cc: Edmonton.CityCentre@assembly.ab.ca; Nagwan.alguneid@assembly.ab.ca; court.ellingson@assembly.ab.ca</p>
+<p>Subject: Exercising Provincial Jurisdiction to Secure Alberta Refining, Agricultural Competitiveness, and Domestic Affordability</p>
+<p>CAUTION: This email has been sent from an external source. Treat hyperlinks and attachments in this email with care.</p>
+<p>DATE: October 13, 2026</p>
+<p>EXECUTIVE SUMMARY</p>
+<p>Albertans are facing a severe affordability squeeze driven by persistent costs in two foundational areas: fuel and food. Despite living in the energy capital of Canada and benefiting from strong agricultural harvests across the province, Alberta families pay retail fuel and food prices dictated by volatile foreign markets.</p>
+<p>Under Section 92A of the Constitution Act, non-renewable natural resources belong to the province and the people of Alberta. However, our current economic posture relies heavily on exporting raw, unrefined bitumen to foreign refineries — primarily in the United States — only to import finished products whose prices are set by international markets.</p>
+<p>To protect Albertans from global shocks, insulate our agricultural sector from soaring freight costs, and retain wealth within the province, the Legislative Assembly must use its provincial powers to incentivize domestic refining, modernize royalty structures for refined products, and ensure Alberta resources directly benefit Alberta ratepayers.</p>
+<p>THE ALBERTA PARADOX: RESOURCE-RICH, COST-BURDENED</p>
+<p>1. The Agricultural &amp; Freight Trap</p>
+<p>Alberta farmers and ranchers produce top-tier grain, beef, and canola.</p>
+<p>Yet, local food processing and regional freight costs remain artificially high because every tractor, combine, and transport truck relies on diesel tied to international oil benchmarks. A successful harvest in the Prairies cannot deliver lower grocery prices to local families if the fuel required to process and haul food remains exposed to global crises.</p>
+<p>2. The Refining Deficit &amp; Strategic Risk</p>
+<p>Alberta extracts millions of barrels of heavy crude daily, but refines only a fraction of that production in-province.</p>
+<ul>
+<li>U.S. Gulf Coast Dependency: Relying on foreign refineries leaves Alberta's primary economic driver vulnerable to U.S. pipeline bottlenecks, trade friction, and foreign refinery outages.</li>
+</ul>
+<ul>
+<li>Paying the Markup: The value-added margin on most of Alberta's crude — the refining profit, the specialized jobs, the tax base — is captured where the refining happens, and that is mostly not here.</li>
+</ul>
+<p>ADDRESSING PROVINCIAL OBJECTIONS WITH PRAGMATIC SOLUTIONS</p>
+<p>Objection: "Refineries are too expensive ($10B+) for provincial involvement."</p>
+<p>Reality: Alberta routinely invests in long-term highways, hospitals, and power infrastructure to support economic growth. Partnering on value-add refining infrastructure — similar to historic provincial investments in the oil sands — builds long-term industrial resilience.</p>
+<p>Alberta has already proven the model once: the Sturgeon Refinery in the Industrial Heartland was built on provincial royalty-in-kind bitumen. It also proved the cautionary lesson — at roughly $10 billion, cost discipline and structure matter as much as the concept.</p>
+<p>The answer is to learn from Sturgeon, not to treat it as a reason never to build again.</p>
+<p>Objection: "Intervening in oil prices hurts provincial royalty revenues."</p>
+<p>Reality: Royalty revenue spikes during global crises are temporary and often swallowed by systemic inflation elsewhere in the economy.</p>
+<p>Building domestic refining capacity captures value-added processing profits right here in Alberta, creating permanent, high-paying jobs and broadening the tax base.</p>
+<p>Objection: "Refined fuel logistics are too complex for local markets."</p>
+<p>Reality: Refining capacity does not require a single mega-project.</p>
+<p>Modular, regional refining hubs strategic to Alberta's industrial corridors (like the Industrial Heartland) directly supply Prairie freight, agriculture, and municipal fleets.</p>
+<p>PRACTICAL PROVINCIAL POLICY STEPS</p>
+<p>Alberta has the legislative tools to address this crisis today. The provincial government should take four clear actions:</p>
+<p>1. Establish an Alberta Value-Added Energy &amp; Refining Strategy:</p>
+<ul>
+<li>Leverage provincial royalty-in-kind (RIK) programs and public-private partnerships to guarantee feedstock for modern, heavy-crude refining facilities located within Alberta's Industrial Heartland.</li>
+</ul>
+<ul>
+<li>Condition provincial infrastructure support on agreements that a dedicated portion of refined diesel and gasoline be allocated to domestic Alberta supply chains at stable, cost-plus regulated rates.</li>
+</ul>
+<p>2. Incentivize Provincial Fuel Processing &amp; Petrochemical Integration:</p>
+<ul>
+<li>Expand provincial incentive programs (such as the Alberta Petrochemicals Incentive Program) to explicitly target local fuel refining, fertilizer production, and agricultural input manufacturing.</li>
+</ul>
+<p>3. Protect Alberta Agriculture and Supply Chains:</p>
+<ul>
+<li>Establish a provincial Agricultural &amp; Freight Fuel Reserve Mechanism that shields Alberta's farming, food-processing, and trucking sectors from sudden geopolitical diesel surges.</li>
+</ul>
+<p>4. Assert Resource Ownership for Domestic Benefit:</p>
+<ul>
+<li>Reaffirm the province's constitutional role under Section 92A to ensure the development of Alberta's resources prioritizes long-term economic stability and energy security for Alberta residents over short-term foreign corporate</li>
+<p>payouts.</p>
+</ul>
+<p>PLAYING IT FORWARD: THE COST OF INACTION FOR ALBERTA</p>
+<p>If the Legislative Assembly maintains a passive, export-only approach, the outcomes are clear:</p>
+<ul>
+<li>Exposure to foreign trade &amp; pipeline bottlenecks: price volatility at local gas pumps; lost processing jobs and economic diversification; wealth drained to foreign refining hubs.</li>
+</ul>
+<ul>
+<li>Persistent input-driven inflation: high diesel = high local grocery prices; eroded purchasing power for Alberta families; vulnerability to foreign trade decisions.</li>
+</ul>
+<ul>
+<li>Permanent affordability strain: Alberta families will continue to suffer from inflated living costs despite residing in the richest energy region in North America.</li>
+</ul>
+<ul>
+<li>Lost industrial value: Billions of dollars in value-added processing profits and specialized engineering jobs will continue flowing to Texas and the U.S. Midwest rather than staying in Alberta.</li>
+</ul>
+<ul>
+<li>Erosion of public trust: Failing to leverage our resource wealth to secure domestic energy and food security undermines the core promise of Alberta's resource sovereignty.</li>
+</ul>
+<p>CONCLUSION</p>
+<p>Alberta has the resources, the skilled workforce, and the constitutional authority to lead Canada in energy independence and domestic affordability. What is required now is leadership in the Legislature to build value-added processing here at home.</p>
+<p>We urge both the government and the opposition to champion a provincial refining and supply-chain strategy in the Legislative Assembly.</p>
+<p>Respectfully submitted,</p>
+<p>Geoffrey Hunter</p>
+<p>Edmonton, Alberta</p>
+<p>[geoffeemccoll2025@gmail.com](mailto:geoffeemccoll2025@gmail.com)</p>
+<h3>Reply — covering email (full text)</h3>
+<p>Good day,</p>
+<p>Thanks for contacting the Government of Alberta.</p>
+<p>Please see attached a response from the Minister of Energy and Minerals.</p>
+<p>Thank you.</p>
+<p><strong>Energy and Minerals</strong></p>
+<p>324 Legislature Building</p>
+<p><strong>T</strong><strong>:</strong> 780.427.3740   [energy.alberta.ca](file://goa/desktop/E_J/jacquie.sabourin/Desktop/MO/aep.alberta.ca)****</p>
+<p>![GoA\-2016](cid:image001.jpg@01DD66EB.F1FF48D0)</p>
+<p>Classification: Protected A</p>
+<h3>Reply — the signed letter (text extraction of the attached PDF "50973- Signed by Minister.pdf")</h3>
+<p>Verified against the signed original held by this office; the text below follows the original.</p>
+<p>ALBERTA Energy and Minerals Office ofthe Minister MLA, Fort McMurray- Lac La Biche</p>
+<p>AR50973</p>
+<p>October 28, 2026</p>
+<p>Mr. Geoffrey Hunter geoffeemccoll2025@gmail.com</p>
+<p>Dear Geoffrey Hunter:</p>
+<p>Thank you for your email outlining policy suggestions to strengthen Alberta's refining sector and support reliable, affordable fuel supplies for agriculture, and other essential industries. As Minister of Energy and Minerals, I am pleased to respond on behalf of the Government of Alberta.</p>
+<p>Alberta's existing refining sector already produces more refined petroleum products than the province consumes, with surplus production supplying markets outside Alberta, primarily in Western Canada. Although trade statistics also show substantial refined petroleum product imports into Alberta, the Canada Energy Regulator notes that most are condensate: a light hydrocarbon blended with oil sands bitumen so it can flow through pipelines. These imports primarily support oil sands transportation requirements rather than meeting domestic demand for gasoline and diesel, markets which are well supplied from production within Alberta.</p>
+<p>Our government supports private-sector investment in Alberta, including the construction of refineries. Alberta's abundant crude oil supply, low taxes, and stable regulatory environment provide a significant advantage for the refining sector. However, because existing production exceeds provincial consumption, a new large-scale refinery would need to sell a substantial portion of its production outside Alberta. A new refinery in Alberta would compete with established refineries in other jurisdictions that are closer to major consuming markets. Ultimately, investment decisions regarding refineries and their supporting infrastructure are made by project proponents, according to free market conditions, guided by the forces of supply and demand.</p>
+<p>...12</p>
+<p>324 Legislature Building, Edmonton, Alberta T5K2B6 Canada Telephone 780-427-3740</p>
+<p>Printed on recycled paper</p>
+<p>Classification: Protected A -2-</p>
+<p>Royalty-in-kind arrangements can be used to provide a refinery feedstock, but they do not eliminate the value of the crude supplied, the cost of refining it, or the need to compete in refined product markets. Similarly, allocating fuel to Alberta consumers at regulated "cost-plus" prices would require government intervention in commercial pricing and supply arrangements, which would reduce the profitability of the refining sector. Such an approach could risk reducing investment in the energy sector, undermining long-term refined product supply, while also raising potential legal, trade, and regulatory risks.</p>
+<p>Existing provincial programs support eligible processing investments, which at present are focused on natural gas and natural gas liquids feedstocks. The Alberta Petrochemicals Incentive Program includes qualifying fertilizer, petrochemicals, and fuel manufacturing projects using eligible feedstocks, rather than providing an incentive for conventional heavy-crude refining. These projects can include gas-to-liquids fuel production as well as the production of products designed for blending into the refined product pool, so this program is able to increase refined fuel supply in Alberta.</p>
+<p>An agricultural and freight fuel reserve would involve fuel purchases, storage, maintenance, and distribution costs. Although a reserve may potentially provide temporary protection against physical supply disruptions, its ability to offset sustained market price increases would be limited by available stocks and the cost of replenishing them. Alberta currently provides fuel-cost assistance through the Alberta Farm Fuel Benefit and the oil price-based Fuel Tax Relief Program. As a result, provincial gasoline and diesel taxes are currently suspended through December 31, 2026. These measures reduce costs while allowing fuel supply and investment decisions to respond to market conditions.</p>
+<p>Our government remains committed to managing Alberta's resources for the long-term benefit of Albertans, supporting investment, employment and public revenues that help fund essential services.</p>
+<p>Thank you once again for contacting the Government of Alberta and sharing your ideas to strengthen Alberta's energy sector and support essential industries. I hope you find this information helpful.</p>
+<p>Sincerely,</p>
+<p>Brian Jean, K.C., ECA Minister</p>
+<p>Classification: Protected A</p>
+<hr>
+</section><section class="pair"><h2>PAIR 4 — MLA David Shepherd (electricity)</h2>
+<ul>
+<li><strong>Letter date:</strong> October 13, 2026 (sent 1:11 PM) — note: the pair as selected says "Oct 14 letter"; on the record the letters were sent Oct 13 and Shepherd's replies are dated Oct 14, 2026</li>
+<li><strong>Desk:</strong> The Honourable RJ Sigurdson, Minister of Affordability and Utilities (AU.Minister@gov.ab.ca); cc Premier, MLA David Shepherd, Opposition Leader, MLA Kris Sabey's office (Sherwood Park)</li>
+<li><strong>Subject:</strong> Alberta generates the power — Albertans pay among Canada's highest prices for it</li>
+<li><strong>Reply used:</strong> MLA David Shepherd, October 14, 2026, 15:56 (register REP-004). The alternate Shepherd reply of the same day (REP-002, on the refining letter) is held in the same recovered file series and can be swapped in.</li>
+</ul>
+<h3>Reply with the full as-sent letter quoted (verbatim recovery file, complete)</h3>
+<p>Hello Geoffrey,</p>
+<p>Thanks for including my office on your email to Minister Sigurdson regarding electricity costs in Alberta.</p>
+<p>I agree - Albertans deserve a break from paying some of the highest prices in Canada for electricity. This is another issue we addressed in  <a href="https://www.ctvnews.ca/edmonton/alberta-legislature/article/alberta-ndp-proposes-ditching-grocery-store-covenants-creating-price-watchdog-in-plan-to-reduce-food-bills/">the Alberta Affordability Agenda my colleagues and I put forward earlier this year</a>. It’s our commitment that an Alberta NDP government will cut household electricity bills by 10% — including distribution and transmission costs — to make monthly bills more stable and predictable. And I appreciate the specific suggestions you’ve provided on changes that could be made as part of that work.</p>
+<p>I see that you cc’d my colleague, Kyle Kasawsi, our Shadow Minister for Affordability and Utilities and he will be happy to consider them as he works to help develop our policy proposals for the next election.</p>
+<p>So, than you again for writing and for your advocacy.</p>
+<p><a href="https://www.assembly.ab.ca/">https://www.assembly.ab.ca/</a></p>
+<p><strong>David Shepherd</strong></p>
+<p><em>MLA, Edmonton-City Centre</em></p>
+<p><em>Shadow Minister for Public Safety and  Emergency Services</em></p>
+<p><em>Deputy House Leader</em></p>
+<p>10208 – 112 Street, Edmonton AB T5K 1M4</p>
+<p>[edmonton.citycentre@assembly.ab.ca](mailto:edmonton.citycentre@assembly.ab.ca)</p>
+<p>780 414 0743</p>
+<p>![](cid:image002.png@01DD5BF4.874978F0)</p>
+<p>Sign up for my e-newsletter <a href="https://e1.envoke.com/ext/pages/3c9c98f916dc29274bf69fa49dbab986">here</a>.</p>
+<p><em> </em></p>
+<p><em>We respectfully acknowledge that we are located in <strong>ᐊᒥᐢᑿᒌᐚᐢᑲᐦᐃᑲᐣ</strong> Amiskwaciwâskahikan (Edmonton) on Treaty 6 territory and Fort Edmonton Métis District, a traditional gathering place for diverse Indigenous peoples including the Cree, Blackfoot, Métis, Nakota Sioux, Iroquois, Dene, Ojibway/ Saulteaux/Anishinaabe, Inuit, and many others whose histories, languages, cultures and work continue to influence our communities.</em></p>
+<p>thank you again for writing and for your advocacy.</p>
+<p>-----Original Message-----</p>
+<p>From: Geoffrey Hunter &lt;geoffeemccoll2025@gmail.com&gt;</p>
+<p>Sent: Tuesday, October 13, 2026 1:11 PM</p>
+<p>To: AU.Minister@gov.ab.ca</p>
+<p>Cc: premier@gov.ab.ca; Edmonton-City Centre &lt;Edmonton.CityCentre@assembly.ab.ca&gt;; leader@albertandp.ca; Sherwood Park &lt;Sherwood.Park@assembly.ab.ca&gt;</p>
+<p>Subject: Alberta generates the power — Albertans pay among Canada's highest prices for it</p>
+<p>Dear Minister Sigurdson,</p>
+<p>I am an Edmonton resident who supports himself on the Assured Income for the Severely Handicapped (AISH). I am writing about electricity — the one bill in this province that makes the least sense. I am sharing the same facts with the Official Opposition, because this should not be a partisan question.</p>
+<p>On the standard comparison — a household using 1,000 kilowatt-hours a month, at rates in effect April 1, 2025 — an Edmonton home pays $220.02. Toronto pays $155.69. Edmonton runs about 41 percent above Toronto, second-highest in Canada behind only Calgary, in the province that generates the power and now exports its surplus.</p>
+<p>To be fair to the facts: the energy itself is no longer the problem.</p>
+<p>Alberta's wholesale pool price fell from an average of $162.46 per megawatt-hour in 2022 to $43.68 in 2025, after more than 3,000 megawatts of new capacity came online. And the Rate of Last Resort, which replaced the old monthly regulated rate on January 1, 2025, ended the spikes that hit 32.4 cents a kilowatt-hour in August 2023 — the default rate is now fixed for two years at roughly 12 cents, energy only, with resets capped at 10 percent. What remains is the other half of the bill: transmission, distribution and riders.</p>
+<p>Delivery charges are now the larger share of what an Edmonton household pays, and they are set through regulatory processes few Albertans can follow.</p>
+<p>I ask three things. First, make the all-in price the headline number:</p>
+<p>publish the full residential bill — energy, transmission, distribution and riders together — by city, every year, so Albertans judge this system by the bill they actually pay, not by the energy rate alone.</p>
+<p>Second, aim the regulatory scrutiny where the money now is: rigorous Alberta Utilities Commission cost-of-service review of the delivery charges, done carefully enough that it does not defer the grid investment a fast-growing province genuinely needs. Third, strengthen the customer's side of the market: make the Utilities Consumer Advocate independent and properly resourced, finish implementing the retail-market review your government accepted in principle, and help the roughly one in four households still on the default rate move to competitive contracts with informed consent — while protecting the new supply build-out that actually brought wholesale prices down.</p>
+<p>Albertans did not choose to pay the country's highest power bills in the province that produces the power. I ask your government to choose differently — and to start by showing us the whole bill.</p>
+<p>Respectfully,</p>
+<p>Geoffrey Hunter</p>
+<p>Edmonton, Alberta</p>
+<p>[geoffeemccoll2025@gmail.com](mailto:geoffeemccoll2025@gmail.com)</p>
+<hr>
+</section><section class="pair"><h2>PAIR 5 — Canada Energy Regulator filings C42240 and C42241</h2>
+<p>Two filings with the Commission of the Canada Energy Regulator, published here as filing records. The documents themselves stand on the Regulator's public registry, REGDOCS, exactly as filed, and are linked rather than re-published.</p>
+<h3>C42240 — IESO emergency export application (EPE-421)</h3>
+<ul>
+<li><strong>Filed:</strong> December 5, 2026. Filing ID C42240.</li>
+<li><strong>The filing:</strong> this office's submission on the Independent Electricity System Operator's application to export electricity on an emergency basis, up to 4,000 MW for ten years from March 1, 2027.</li>
+<li><strong>On the public registry:</strong> the submission is REGDOCS document A9Z0D3 and the filing receipt A9Z0D4, at the <a href="https://apps.cer-rec.gc.ca/REGDOCS/Item/Filing/C42240">CER filing page for C42240</a>.</li>
+</ul>
+<h3>C42241 — EDF Trading North America export application</h3>
+<ul>
+<li><strong>Filed:</strong> December 6, 2026, ahead of the December 14, 2026 comment deadline. Filing ID C42241. The required copy to the applicant was emailed to EDF Trading North America the same night.</li>
+<li><strong>The filing:</strong> this office's comment on EDF Trading North America, LLC's application to export electricity to the United States.</li>
+<li><strong>On the public registry:</strong> the submission, receipt, and confirmation stand at the <a href="https://apps.cer-rec.gc.ca/REGDOCS/Item/Filing/C42241">CER filing page for C42241</a>.</li>
+</ul>
+<p>One part of this record stands open, and the Vault does not hide it: the paper copies of both packets, which the Regulator's process also called for, remain unmailed past their December 9, 2026 deadline. They are in the Minister's hands, addressed to the Canada Energy Regulator in Calgary. The electronic filings stand as filed.</p>
+</section><section class="pair"><h2>PAIR 6 — Statistics Canada trade file (Edmonton trade capacity)</h2>
+<ul>
+<li><strong>Letter date:</strong> November 16, 2026 (sent 12:42 PM; campaign letter #144)</li>
+<li><strong>Desk:</strong> Statistics Canada (infostats@statcan.gc.ca); cc Minister Steven MacKinnon, Minister Joseph Schow (JETI.Minister@gov.ab.ca), Mayor Andrew Knack; Edmonton Global as body-only joint pen</li>
+<li><strong>Subject:</strong> One published statement of Edmonton's trade capacity: cargo, rail, and workforce figures in one place</li>
+<li><strong>Reply:</strong> Statistics Canada, TIC/TEC division, relayed by Carter Thompson, Statistical Information Services, November 18, 2026 (register REP-012; case CAS-1220926)</li>
+</ul>
+<h3>The full message of record (the reply, the analyst's November 17 covering note, and the complete as-sent letter quoted in the thread, in that order)</h3>
+<p>Unlabelled - Non étiqueté</p>
+<p>Hello again, Geoffrey. I’ve heard back from the division. Please see their response, below:</p>
+<p><em>Thank you for your suggestion to have “a single published statement of this region's [publish an Edmonton trade capacity statement... airport cargo, rail, and workforce figures in one place] trade capacity”. </em></p>
+<p><em> </em></p>
+<p><em>The TIC TEC (Trade by Importer Characteristics &amp; Trade by Exporter Characteristics) team presently has some major projects on the go. They are dealing with the on-going trade and tariff situation with the present administration of the U.S.A. </em></p>
+<p><em> </em></p>
+<p><em>Your suggestion has been added as an item to the list of TIC and TEC improvements and future development.</em></p>
+<p>Carter</p>
+<p><strong>From:</strong> Thompson, Carter (StatCan)</p>
+<p><strong>Sent:</strong> Tuesday, November 17, 2026 10:18 AM</p>
+<p><strong>To:</strong> 'geoffeemccoll2025@gmail.com' &lt;geoffeemccoll2025@gmail.com&gt;</p>
+<p><strong>Subject:</strong> Trade by Exporter and Importer Characteristics - Edmonton - CAS-1220926</p>
+<p>Hello Geoffrey, I’ve reached out to the division responsible for Trade by Exporter and Importer Characteristics to see what kind of options we have. Once I hear back from them, I’ll let you know.</p>
+<p>Carter Thompson</p>
+<p>Acting Consulting Analyst Team Manager / Gestionnaire des analystes-conseils intérimaire</p>
+<p>Statistics Canada – Statistical Information Services / Statistique Canada – Service de Renseignements Statistiques</p>
+<p>Government of Canada / Gouvernement du Canada</p>
+<p>[carter.thompson@statcan.gc.ca](mailto:carter.thompson@statcan.gc.ca)</p>
+<p>From: [geoffeemccoll2025@gmail.com](mailto:geoffeemccoll2025@gmail.com) &lt;[geoffeemccoll2025@gmail.com](mailto:geoffeemccoll2025@gmail.com)&gt;</p>
+<p>Sent: November 16, 2026 12:42 PM</p>
+<p>To: Infostats / infostats (STATCAN) &lt;[infostats@statcan.gc.ca](mailto:infostats@statcan.gc.ca)&gt;</p>
+<p>Cc: [Steven.MacKinnon@parl.gc.ca](mailto:Steven.MacKinnon@parl.gc.ca); [JETI.Minister@gov.ab.ca](mailto:JETI.Minister@gov.ab.ca); [andrew.knack@edmonton.ca](mailto:andrew.knack@edmonton.ca)</p>
+<p>Subject: One published statement of Edmonton's trade capacity: cargo, rail, and workforce figures in one place</p>
+<p>November 16, 2026</p>
+<p>Statistics Canada</p>
+<p>Government of Canada</p>
+<p>Dear Statistics Canada,</p>
+<p>I am an Edmonton resident and taxpayer, and I am writing to ask for one document that does not exist yet: a single published statement of this region's trade capacity. I copy the Minister of Transport and Alberta's Minister of Jobs, Economy, Trade and Immigration as joint pens, and the Mayor and Council of Edmonton and Edmonton Global as the region's convenors, because the figures live in several houses and the statement has to be assembled jointly.</p>
+<p>Let me be precise about the gap, because the loose version of this claim is wrong and I am not writing it. Statistics Canada does publish Edmonton as a distinct census metropolitan area in its Trade by Exporter and Importer Characteristics program for goods. What is true is narrower, and it is enough: Edmonton has no distinct line in the headline provincial and national merchandise-trade totals, and the metropolitan-level data that does exist is limited and, on Edmonton Global's account, badly misattributes energy exports that originate in this region to Calgary. Meanwhile the physical capacity is real and verifiable... an international cargo hub at Edmonton International Airport supported through the National Trade Corridors Fund, and a foreign trade zone at Port Alberta.</p>
+<p>The result is that when this region makes its corridor asks, to Ottawa or to the province, the numbers arrive scattered across programs and governments, or do not arrive at all. The asks travel as assertion.</p>
+<p>They should travel as evidence.</p>
+<p>My proposal: publish an Edmonton trade capacity statement... airport cargo, rail, and workforce figures in one place... built on the metropolitan trade data Statistics Canada already produces, with the cargo limb supplied through Transport Canada, the workforce limb through Alberta's trade ministry, and the region's own bodies convening what only they hold.</p>
+<p>The price of acting is small. The figures exist; this is assembly and publication, not a new data collection. The price of not acting is that a region holding a cargo hub and a trade zone keeps arguing its case without a balance sheet, while the data that does exist quietly credits its exports to another city.</p>
+<p>The pathway already exists. The program that publishes Edmonton as a metropolitan area is yours; the corridor and workforce desks are copied as joint pens; the region convenes. Nothing new has to be created... only gathered into one statement with Edmonton's name on it.</p>
+<p>I write in the spirit of my ministry's short form: research deeply, speak clearly, bring solutions. The solution here is one statement, published once, that every corridor ask from this region can stand on.</p>
+<p>Thank you for your attention.</p>
+<p>Respectfully,</p>
+<p>Geoffrey Hunter (McColl)</p>
+<p>Edmonton, Alberta</p>
+<p>[geoffeemccoll2025@gmail.com](mailto:geoffeemccoll2025@gmail.com)</p>
+<p>Ministry of the Citizen:</p>
+<p>[the Ministry’s former web address, retired December 15, 2026]</p>
+<hr>
+</section><section class="pair"><h2>PAIR 7 — FEWO fertility file</h2>
+<ul>
+<li><strong>Instrument:</strong> written brief to the House of Commons Standing Committee on the Status of Women (FEWO), study on the state of fertility in Canada</li>
+<li><strong>Filed:</strong> December 7, 2026 (~18:56 CST) to FEWO@parl.gc.ca (Gmail 1a253264b4c38dbe; the office's 38th delivered filing). The brief is published by the committee as BR14442610.</li>
+<li><strong>Correspondence of record:</strong> the committee clerk's email of December 14, 2026 (personal information is not recommended in published briefs; confirmation asked whether the email address in the signature is to be included), and the Ministry's reply of December 15, 2026 (SENT 09:44 CST, Gmail 1a27a607216faf5b) confirming INCLUDE, on the Minister's ruling of December 15, 2026, 06:31 CST.</li>
+</ul>
+<h3>The brief as filed (full text)</h3>
+<p>To: The Standing Committee on the Status of Women (FEWO) Re: Study on the state of fertility in Canada From: Geoffrey Hunter (McColl), Ministry of the Citizen, Edmonton, Alberta Date: December 7, 2026</p>
+<p>The Ministry of the Citizen is a one-person civic office in Edmonton that files research-backed submissions on the public record. This brief addresses one part of the committee's study: the design of the existing federal supports for family-building, and in particular the tax credit through which nearly all of that support flows.</p>
+<p><strong>The ground.</strong> Canada's total fertility rate was 1.25 children per woman in 2024, a record low (Statistics Canada, The Daily, September 24, 2025). One cycle of in vitro fertilization costs approximately $15,000 to $20,000 all-in, and most patients require more than one cycle (Fertility Matters Canada, Fertility and Family-Building Coverage Report Card 2026). The question before the committee is not whether Canadians face a cost barrier to family-building. It is whether the federal support built for that barrier actually reaches the Canadians with the least.</p>
+<p><strong>The design flaw.</strong> Fertility expenses are eligible expenses under the Medical Expense Tax Credit (Income Tax Act, s. 118.2). The credit is non-refundable. It is worth nothing at all to a Canadian whose tax payable is already zero, and it applies only to expenses above a threshold (the lesser of 3% of net income or $2,890 for 2026), at the lowest federal rate of 14%. The one refundable federal patch, the Refundable Medical Expense Supplement, pays 25% of allowable expenses but is capped at $1,534 for 2026 and requires earned income. Set against a $15,000 to $20,000 cycle, the federal floor for the lowest-income Canadian is at most about fifteen hundred dollars, and for a Canadian with no tax payable and no earned income it is zero. The support is largest for those with the most tax payable and disappears exactly where the need is greatest. Eligibility is not access: for a Canadian with no tax payable, a non-refundable credit does not reduce the cost of a cycle by one dollar. That is not a gap in the program's funding. It is a feature of its design, and design can be corrected.</p>
+<p><strong>What the provinces have already shown.</strong> The provinces have not waited for Ottawa. Refundable fertility credits now run at 25% in Ontario (a credit forecast to deliver $160 million in tax support over its first three years), 40% in Manitoba and Nova Scotia, and 50% in Saskatchewan; Quebec's refundable credit reached 4,280 beneficiaries in 2023, and British Columbia funds its program at $34 million per year (Northwest Territories Legislative Assembly, tabled jurisdictional scan TD 444-20(1), February 4, 2026; provincial budget and tax-expenditure publications as cited in this office's research record). The same scan records that Alberta, this writer's province, funds nothing at all. A patchwork in which one province is at zero is what a country gets when the floor is left to the provinces. The federal tax system is the one instrument that reaches every province equally, and at present its floor is upside down.</p>
+<p><strong>The missing numbers.</strong> This brief states no federal price for the correction it recommends, because none exists, and that absence is itself a finding the committee should record. No costing of making the Medical Expense Tax Credit refundable has ever been published by the Parliamentary Budget Officer or by Finance Canada. No count of fertility claimants under the credit exists, or can: the income tax return captures medical expenses only as aggregate dollar lines (33099, 33199 and 33200), with no field for the type of expense, so Ottawa cannot say how many Canadians claim fertility expenses, or what the credit is worth to them. The published anchors show the scale of the instrument, not of the need: the Medical Expense Tax Credit cost $2,200 million in 2023 and is projected at $2,370 million for 2026 across all medical expenses, and the Refundable Medical Expense Supplement is projected at $245 million for 2026 (Finance Canada, Report on Federal Tax Expenditures 2026). The only fertility-specific federal figure ever published is Budget 2022's costing of the surrogacy and donor expense expansion, at $15 million per year. A Parliament asked to weigh equitable access to family-building is being asked to do so without the numbers that would settle the question.</p>
+<p><strong>Recommendations.</strong> This office asks the committee to recommend:</p>
+<p>1. That the treatment of fertility expenses under the Medical Expense Tax Credit be examined for refundability, or for an equivalent refundable support, so that the federal floor is worth the same to a Canadian with no tax payable as it is to a Canadian with plenty, at a rate informed by the provincial refundable comparators already in force. Any equivalent support should be judged by that same test: whether it delivers meaningful support to an eligible Canadian with no tax payable. 2. That the Parliamentary Budget Officer be tasked with costing that change, so that the next stage of this study's work proceeds on a published federal figure rather than on its absence. 3. That Finance Canada publish a fertility estimate for the Medical Expense Tax Credit in the Report on Federal Tax Expenditures, so that the size of the population this credit serves, and fails, is on the public record.</p>
+<p>None of these asks presumes the committee's conclusion on the larger questions before it. Each is a step toward a federal support whose value does not depend on how much tax the person claiming it happens to owe.</p>
+<p>Respectfully submitted,</p>
+<p>Geoffrey Hunter (McColl) Ministry of the Citizen Edmonton, Alberta geoffeemccoll2025@gmail.com</p>
+<h3>The clerk's email, December 14, 2026 (full text, from Tina Miller, Procedural Clerk)</h3>
+<p>Hello,</p>
+<p>Please note that we recommend that personal information not be included on a written brief as these are published to the committee's Webpage: https://www.ourcommons.ca/committees/en/FEWO/StudyActivity?studyActivityId=13634118</p>
+<p>Could you please confirm whether you wish to include or exclude the email address noted in your signature?</p>
+<p>Regards, Tina Miller Clerk of the Standing Committee on the Status of Women Committees and Legislative Services Directorate House of Commons of Canada Tel.: 613-995-6119</p>
+<p>Greffière du Comité permanent de la condition féminine Direction des comités et des services législatifs Chambre des communes du Canada Tél. : 613-995-6119 Dernières publications du Comité au #FEWO</p>
+<h3>The Ministry's reply, December 15, 2026 (full text as sent)</h3>
+<p>Ms. Miller,</p>
+<p>Thank you for your email of December 14, 2026, and for the committee's consideration of my written brief on the study on the state of fertility in Canada, filed December 7, 2026.</p>
+<p>Please include my email address, geoffeemccoll2025@gmail.com, in the published version of the brief. I confirm that the address in my signature is to appear as submitted.</p>
+<p>Geoffrey Hunter (McColl) Edmonton, Alberta geoffeemccoll2025@gmail.com</p>
+<hr>
+</section><section class="pair"><h2>PAIR 8 — EPEA submission (filing #41) and the department's invitation</h2>
+<ul>
+<li><strong>Instrument:</strong> written submission on the Environmental Protection and Enhancement Act review, prepared October 26, 2026; prepared but never transmitted in October (the Oct 26, 2026 draft is headed NOT SENT, and the department confirmed it held no submission)</li>
+<li><strong>Invitation:</strong> Corinne Kristensen, Director, Regulatory Assurance, Environment and Protected Areas, December 14, 2026 — the department could not find the submission and invited re-submission to EPA.EPEAReview@gov.ab.ca (register REP-030)</li>
+<li><strong>Filed:</strong> December 15, 2026, 10:28 CST, to EPA.EPEAReview@gov.ab.ca, cc Kristensen — filing #41 (Gmail 1a27a88fd698a7c7). Receipt confirmed by the department the same morning (Gmail 1a27a8a49fa40667).</li>
+</ul>
+<h3>The invitation email (full text)</h3>
+<p>Dear Geoffrey Hunter (McColl):</p>
+<p>The Honourable Grant Hunter, Minister of Environment and Protected Areas, forwarded your email about the <em>Environmental Protection and Enhancement Act </em>(EPEA) review and I am pleased to respond.</p>
+<p>You are correct that engagement closed on October 30, 2026.  All submissions received were accepted.</p>
+<p>Your email mentioned that you prepared a submission on October 26, 2026, however we cannot find your submission.  If you would like to re-submit so it can be considered as part of this review, please send it to [EPA.EPEAReview@gov.ab.ca](mailto:EPA.EPEAReview@gov.ab.ca).</p>
+<p>A significant number of submissions were received as part of engagement, and the department is currently reviewing the feedback as is indicated on the engagement webpage.  All information received is being considered and will help to inform policy recommendations and potential legislative amendments.</p>
+<p>For more information, please contact me at [corinne.kristensen@gov.ab.ca](mailto:corinne.kristensen@gov.ab.ca) or [EPA.EPEAReview@gov.ab.ca](mailto:EPA.EPEAReview@gov.ab.ca).</p>
+<p>Kind regards,</p>
+<p>Corinne Kristensen she/her</p>
+<p>Director, Regulatory Assurance</p>
+<p>Environment and Protected Areas</p>
+<p>Regulatory Assurance Division</p>
+<p>7th floor, South Petroleum Plaza</p>
+<p>9915-108 Street, Edmonton, AB T5K 2G8</p>
+<p>Email: [corinne.kristensen@gov.ab.ca](mailto:corinne.kristensen@gov.ab.ca)</p>
+<p>Environmental Hotline: 1-800-222-6514</p>
+<p>Classification: Protected A</p>
+<h3>The submission as filed December 15, 2026 (full text of the sent message, including its covering note)</h3>
+<p>Dear Ms. Kristensen and the EPEA review team,</p>
+<p>Thank you for your email of December 14, 2026. The record, stated plainly: I prepared the submission below on October 26, 2026, but on this office's verification it was not transmitted at the time, which is why your search found no submission from me. I file it now, in response to your invitation, so that it can be considered as part of this review. The text is as prepared on October 26, 2026.</p>
+<p>Geoffrey Hunter (McColl)</p>
+<hr>
+<p>Written submission on the Environmental Protection and Enhancement Act review (prepared October 26, 2026)</p>
+<p>To the EPEA review team,</p>
+<p>I am writing as an Edmonton resident and citizen. I support the stated aims of this review... faster approvals, clearer rules, and more certainty for people who want to build and invest in Alberta, while maintaining strong environmental protections. Speed and protection do not have to trade against each other. What decides whether they do is the machinery, and that is what this submission is about.</p>
+<p>My one request is simple: if a category of project is removed from the list of activities that require a full environmental assessment, the removal should have to pass a public test that anyone can check.</p>
+<p>That test should answer three questions, in writing, before the removal takes effect:</p>
+<p>1. What are the standard requirements that will cover this category instead, word for word?</p>
+<p>2. Who certifies that those requirements cover the risk for this kind of project, and how is that certification published?</p>
+<p>3. What public record will exist afterward, so a citizen can see which projects went ahead under the standard requirements and how they performed?</p>
+<p>If those three answers are published, a faster process is a decision the public can verify, and industry gets the certainty this review is aiming for. If they are not published, a category removal is a decision the public simply has to trust, and trust without a record does not last.</p>
+<p>The same principle supports the Act's own stated foundations, which your engagement page says are being maintained: polluter pays, shared stewardship, and opportunities for public input into regulatory processes. A published test is how those principles survive a faster system.</p>
+<p>I am not asking for more process. I am asking that whatever process remains be checkable... that the measure be published, the owner be named, and the record be visible. That is good for investors, good for the province, and good for the Albertans who live beside these projects.</p>
+<p>Thank you for running this review and for considering a citizen submission.</p>
+<p>Geoffrey Hunter (McColl)</p>
+<p>Edmonton, Alberta</p>
+<h3>The department's receipt confirmation (full text, December 15, 2026)</h3>
+<p>Hello,</p>
+<p>This email is to confirm that your submission has been received.</p>
+<p>Thank you.</p>
+<p>Corinne Kristensen she/her</p>
+<p>Environment and Protected Areas</p>
+<p>Regulatory Assurance Division</p>
+<p>7th floor, South Petroleum Plaza</p>
+<p>9915-108 Street, Edmonton, AB T5K 2G8</p>
+<p>Email: [corinne.kristensen@gov.ab.ca](mailto:corinne.kristensen@gov.ab.ca)</p>
+<p>Environmental Hotline: 1-800-222-6514</p>
+<p>Classification: Protected A</p>
+<hr>
+</section><section class="pair"><h2>PAIR 9 — Minister Sawhney reply #17 and the December 15 follow-up</h2>
+<ul>
+<li><strong>Parent letter:</strong> November 16, 2026 — a single annual public statement of Alberta's relationships with First Nations and Métis partners (ACO / AIOC) (draft of record `03-communications/drafts/letter-alberta-indigenous-relations-statement-2026-11-16-DRAFT.md`)</li>
+<li><strong>Reply #17:</strong> the Honourable Rajan Sawhney, Minister of Indigenous Relations, December 2, 2026 (signed letter AR 53556, delivered as a PDF attachment; register REP-017)</li>
+<li><strong>Follow-up:</strong> FOLLOWUP-2026-12-15-SAWHNEY-FURTHER-INFORMATION, SENT December 15, 2026 on the Minister's tap, threaded on reply #17's thread (Gmail 1a27afb0c627b019)</li>
+</ul>
+<h3>Reply #17 — covering email (full text)</h3>
+<p>Dear Geoffrey Hunter (McColl):</p>
+<p>Attached is Minister Sawhney’s letter in response to your correspondence dated November 16, 2026.</p>
+<p>Kind regards,</p>
+<p><strong>Office of the Honourable Rajan Sawhney</strong></p>
+<p>Minister of Indigenous Relations</p>
+<p>Room 104, 10800 – 97 Avenue</p>
+<p>Edmonton, Alberta T5K 2B6</p>
+<p>T: 780-422-4144</p>
+<p>E: [ir.ministeroffice@gov.ab.ca](mailto:ir.ministeroffice@gov.ab.ca)</p>
+<p>![GoA\-2016](cid:image002.jpg@01DD8275.77BA3760)</p>
+<p>Classification: Protected A</p>
+<h3>Reply #17 — the signed letter (full text, pdftotext extraction of "AR 53556 Minister Electronic Response.pdf")</h3>
+<p>53556</p>
+<p>December 2, 2026</p>
+<p>Geoffrey Hunter (McColl) Delivered via email to: geoffeemccoll2025@gmail.com</p>
+<p>Dear Geoffrey Hunter (McColl):</p>
+<p>Thank you for your November 16, 2026, letter regarding annual public reporting on Alberta’s relationships with First Nations and Métis partners, including the roles of the Aboriginal Consultation Office (ACO) and the Alberta Indigenous Opportunities Corporation (AIOC). I share your view that clear, transparent reporting helps partners and people in Alberta understand the government’s progress.</p>
+<p>I appreciate your proposal for a single annual public statement covering consultation timelines, AIOC results and eligibility. The ministry’s annual report is our public account of the ministry’s progress and the central source of information on all department programs and affiliated agencies, including the ACO and AIOC. As you note, AIOC also publishes its own results. I appreciate your input on how we can improve that document going forward.</p>
+<p>Regarding AIOC, I agree it is a critical economic tool. AIOC supports Indigenous communities’ participation in natural resources, agriculture, telecommunication, transportation, tourism, health care and technology sectors by helping them access loan guarantees. AIOC is designed for large, commercially viable investments that generate long-term revenue. Since 2019, the AIOC has provided more than $745 million in loan guarantees that are creating revenue for 43 Indigenous communities.</p>
+<p>You have also raised the issue of housing. I agree that safe, stable and affordable housing is foundational to strong families and communities. Through the Alberta Indigenous Housing Capital Program, developed following provincewide engagement with Indigenous organizations and communities, Alberta’s government supports the development, delivery and ownership of affordable housing by Indigenous communities for Indigenous Peoples. Since 2019, the program has committed about $59 million to multiple Indigenous housing projects across the province.</p>
+<p>…/2</p>
+<p>104 Legislature Building, 10800 – 97 Avenue, Edmonton, Alberta T5K 2B6 Canada Telephone 780-422-4144 Fax 780-638-4052 Printed on recycled paper</p>
+<p>Classification: Protected A Geoffrey Hunter (McColl) Page Two</p>
+<p>Thank you again for sharing your perspective. Transparent reporting on our work with First Nations and Métis partners remains a priority for me and for our government. As Alberta continues to grow and evolve, Indigenous Relations remains focused on supporting Indigenous Peoples and communities as partners, leaders and drivers of their own futures. I value your continued engagement, and my office would be pleased to provide further information should you wish.</p>
+<p>Sincerely,</p>
+<p>Rajan Sawhney Minister of Indigenous Relations</p>
+<p>cc:     Honourable Nathan Neudorf Minister of Assisted Living and Social Services</p>
+<p>104 Legislature Building, 10800 – 97 Avenue, Edmonton, Alberta T5K 2B6 Canada Telephone 780-422-4144 Fax 780-638-4052 Printed on recycled paper</p>
+<p>Classification: Protected A</p>
+<h3>The December 15, 2026 follow-up letter (full text)</h3>
+<p>December 15, 2026</p>
+<p>The Honourable Rajan Sawhney Minister of Indigenous Relations Government of Alberta</p>
+<p>Dear Minister Sawhney,</p>
+<p>I am an Edmonton resident and taxpayer, and I am writing to take up the offer in your letter of December 2, 2026 (your ref AR 53556), in which you wrote that your office would be pleased to provide further information should I wish. I do wish, and this letter names the information.</p>
+<p><strong>Where the file stands.</strong> My letter of November 16, 2026 proposed one annual public statement of Alberta's relationships with First Nations and Métis partners, gathering what is now reported in pieces... the ministry's annual report, the Aboriginal Consultation Office's reporting, and the Alberta Indigenous Opportunities Corporation's own annual report. Your reply shared the premise in terms: "I share your view that clear, transparent reporting helps partners and people in Alberta understand the government's progress." Your answer on the instrument was that the ministry's annual report is your public account and the central source of information on all department programs and affiliated agencies, including the ACO and the AIOC. I accept that answer as the position, and I do not re-argue the proposal here. What the offer of further information lets me do is test the substitution on its own terms, and that is all this letter does.</p>
+<p><strong>The information requested.</strong> Three things, each of which your ministry already holds:</p>
+<p>1. Where, in the ministry's most recent annual report, the account of the Aboriginal Consultation Office and of the Alberta Indigenous Opportunities Corporation appears... the sections or pages a partner or a citizen should read to find them, including where consultation timelines and their outcomes are accounted for. 2. Whether the ministry counts the AIOC's own annual report as part of that public account. A project-level public report exists: the AIOC Annual Report 2025 (fiscal year ended March 31, 2026) carries the portfolio project by project, with guarantee amounts and programme outcomes. Your letter cited the corporation's record... more than $745 million in loan guarantees creating revenue for 43 Indigenous communities since 2019, and about $59 million committed through the Alberta Indigenous Housing Capital Program. If the AIOC's annual report is part of the central account your letter names, a sentence saying so, in one place a reader can find, would join the two documents the way your letter joins them in argument. 3. If any part of what my November letter asked to see gathered... consultation timelines above all... is not carried in the annual report or in the AIOC's reporting, where it does stand in public, or a plain statement that it is not published.</p>
+<p><strong>The requested decision and the next step.</strong> No new publication is proposed in this letter, and no new program or spending is asked. The decision requested is only this: that your office provide the information above, or say which parts of it the ministry does not hold in publishable form. If the annual report already carries the whole account, your reply will show any reader exactly where, and this file closes with the record complete... the premise agreed, the source named, and the source's contents pointed to, on the record, by the desk that answers for the relationship. If parts of the account stand nowhere in public, that answer is equally useful, and it will be received in the spirit your offer was made.</p>
+<p>Thank you for your letter of December 2, and for the offer this one accepts.</p>
+<p>Respectfully,</p>
+<p>Geoffrey Hunter (McColl) Edmonton, Alberta geoffeemccoll2025@gmail.com Ministry of the Citizen: [the Ministry’s former web address, retired December 15, 2026]</p>
+<hr>
+</section><section class="pair"><h2>PAIR 10 — Spruce Grove follow-up and the City's published statistics</h2>
+<ul>
+<li><strong>Parent exchange:</strong> the December 4, 2026 letter (ORIG-2026-12-04-SPRUCE-GROVE-AMBULANCE-MONITORING, sent December 7, 2026) asked the City to publish its ambulance service-level monitoring results; the City replied December 10, 2026 (register REP-026, Gmail 1a260d0077233606 — gist in the reply-harvest register; full text not pulled in this pass, as the pair as selected is the follow-up plus the City's page)</li>
+<li><strong>Follow-up:</strong> REPLY-FOLLOWUP-SPRUCE-GROVE-WEBPAGE-VERIFICATION, SENT December 15, 2026, 10:31 CST on Geoffrey's tap (Gmail 1a27a8b2ec27346c), after the condition was verified MET the same day</li>
+<li><strong>The City's published page:</strong> "Ambulance Service Transition", City of Spruce Grove — https://www.sprucegrove.org/services/emergency-protective-services/ambulance-service-transition/ (fetched live December 15, 2026, 21:32 UTC)</li>
+</ul>
+<h3>The follow-up letter (full text)</h3>
+<p>December 15, 2026</p>
+<p>Mayor Jeff Acker and Council City of Spruce Grove 315 Jespersen Avenue Spruce Grove, Alberta</p>
+<p>Dear Mayor Acker and Members of Council,</p>
+<p>Thank you for your office's reply of December 10, answering my letter of December 4 about publishing the Spruce Grove ambulance service-level monitoring results. Your reply said two things: that weekly service level status reports are being shared every Wednesday on the City's Facebook and LinkedIn pages, and that a dedicated section on the City's Ambulance Transition webpage would carry the reports beginning the following week. I am writing to confirm both, on the record, now that I have checked them.</p>
+<p>The weekly reports are real, and they are current. I have read the City's published Ambulance Service Level Statistics for November 1 to 11, November 12 to 17, November 18 to 24, and November 25 to December 1, posted on November 12, 18, and 25 and December 2 respectively, with the later weeks reporting 100 percent ALS shift staffing. That is the publishing my letter asked for, begun on the cadence your fact sheet promised, and I thank the City for doing it.</p>
+<p>The dedicated section is now live on the City's Ambulance Transition webpage at https://www.sprucegrove.org/services/emergency-protective-services/ambulance-service-transition/ , under the heading "Weekly ambulance and medical first response level statistics," carrying the weekly reports in one place from November 1 through December 8, 2026. The most recent week, December 2 to 8, reports 28 of 28 EHS shifts staffed with ALS, and 37 medical first response incidents, all responded to by ALS.</p>
+<p>One ask remains, and it is small. Please confirm the standing URL of the dedicated section in reply, so the address is on the record between our offices and residents citing the reports are citing the City's own page rather than a social post that will scroll out of view. A weekly report on a feed is a publication for a week. The same report at a standing address is a record, and a record is what a service people meet on the worst day of their year deserves... and what other Alberta communities now moving under the same provincial model will look to as the working example of how the monitoring promise is kept.</p>
+<p>The prices are as plain as the ask. Confirming an address costs the City a reply. Leaving the reports on feeds alone costs the record its permanence, for Spruce Grove first and for every community that follows its example after. Thank you for the December 10 reply, for the reports themselves, and for your service to Spruce Grove.</p>
+<p>Respectfully,</p>
+<p>Geoffrey Hunter (McColl) Edmonton, Alberta geoffeemccoll2025@gmail.com Ministry of the Citizen: [the Ministry’s former web address, retired December 15, 2026]</p>
+<h3>The City's published statistics section (text as fetched live, December 15, 2026)</h3>
+<p>From the page section "Weekly ambulance and medical first response level statistics":</p>
+<p><strong>(December 2 to December 8, 2026)</strong></p>
+<ul>
+<li>Total number of EHS Shifts staffed with ALS: 28 of 28 (100%)</li>
+<li>Emergency medical first response incidents in Spruce Grove: 25</li>
+<li>Non-emergency medical first response incidents: 12</li>
+<li>Total medical first response incidents responded to by ALS: 37 (100%)</li>
+</ul>
+<p><strong>November 25 – December 1, 2026</strong></p>
+<ul>
+<li>Total number of EHS Shifts staffed with ALS: 28 of 28 (100%)</li>
+<li>Emergency medical first response incidents: 22</li>
+<li>Non-emergency medical first response incidents: 39</li>
+<li>Total medical first response incidents responded to by ALS: 61 (100%)</li>
+</ul>
+<p><strong>November 18 – November 24, 2026</strong></p>
+<ul>
+<li>Total number of EHS Shifts staffed with ALS: 28 of 28 (100%)</li>
+<li>Emergency medical calls in Spruce Grove: 23</li>
+<li>Emergency medical calls in Spruce Grove responded to by ALS: 23 (100%)</li>
+</ul>
+<p><strong>November 12 – November 17, 2026</strong></p>
+<ul>
+<li>Total number of EHS Shifts staffed with ALS: 24 of 24 (100%)</li>
+<li>Emergency medical calls in Spruce Grove: 20</li>
+<li>Emergency medical calls in Spruce Grove responded to by ALS: 20 (100%)</li>
+</ul>
+<p><strong>November 1 – November 11, 2026</strong></p>
+<ul>
+<li>Total number of EHS Shifts staffed with ALS: 47 of 48 (97.9%)*</li>
+<li>Emergency medical calls in Spruce Grove: 23</li>
+<li>Emergency medical calls in Spruce Grove responded to by ALS: 23 (100%)</li>
+</ul>
+<p>*Page footnote (condensed here to its operative fact; full text on the page): all but the very first shift following the transition was staffed to agreed ALS levels; on the morning of the transition one of the two Spruce Grove ambulances operated as a Basic Life Support unit due to a staffing shortage from unplanned employee absence; the City raised it with EHS-AB and the Government of Alberta and the impact was rectified for the evening shift and permanently going forward. NOTE: this footnote is the one place in this assembly where text is condensed rather than reproduced in full — the statistics themselves are complete and verbatim.</p>
+<hr>
+</section>
+</main>
+<footer>
+<p class="notgov">The Ministry of the Citizen is an independent citizen's public office. It is not a government body and is not affiliated with any government.</p>
+</footer>
+</body>
+</html>
